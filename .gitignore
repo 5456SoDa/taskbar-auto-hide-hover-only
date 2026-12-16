@@ -1,0 +1,6 @@
+.vs/
+.vscode/
+*.obj
+*.dll
+*.log
+Thumbs.db
