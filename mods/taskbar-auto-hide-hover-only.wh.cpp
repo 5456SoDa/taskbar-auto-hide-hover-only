@@ -4,7 +4,7 @@
 // @description     Smoothly auto-hides the Windows taskbar when not hovered. Supports multi-monitor, Floating Dock, and Smart Flyout Guard.
 // @version         1.0.1
 // @author          5456SoDa
-// @github          https://github.com/5456SoDa/taskbar-auto-hide-hover-only
+// @github          https://github.com/5456SoDa
 // @include         explorer.exe
 // @compilerOptions -luser32
 // @license         MIT
