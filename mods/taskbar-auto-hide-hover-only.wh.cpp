@@ -1,12 +1,13 @@
 // ==WindhawkMod==
 // @id              taskbar-auto-hide-hover-only
 // @name            Taskbar Auto-Hide (Hover Only)
-// @description     Smoothly auto-hides the Windows taskbar when not hovered. Supports multi-monitor, Floating Dock (Taskbar Styler), Smart Flyout Guard, and Zero Reflow.
+// @description     Smoothly auto-hides the Windows taskbar when not hovered. Supports multi-monitor, Floating Dock, and Smart Flyout Guard.
 // @version         1.0.1
 // @author          5456SoDa
 // @github          https://github.com/5456SoDa/taskbar-auto-hide-hover-only
 // @include         explorer.exe
 // @compilerOptions -luser32
+// @license         MIT
 // ==/WindhawkMod==
 
 // ==WindhawkModReadme==
